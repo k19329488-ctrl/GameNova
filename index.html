@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GameNova - Gaming Hub</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #090d18;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  background: #111a2c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #8c72ff;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 8px;
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(135deg, #19113e, #101d35);
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero p {
+  color: #c4c5dc;
+}
+
+.btn {
+  display: inline-block;
+  background: #7958ff;
+  color: white;
+  padding: 13px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+section {
+  padding: 30px 20px;
+}
+
+h2 {
+  color: #a995ff;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+}
+
+.game {
+  background: #172238;
+  padding: 25px 12px;
+  text-align: center;
+  border-radius: 12px;
+  border: 1px solid #303c58;
+}
+
+.game span {
+  font-size: 38px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+  background: #111a2c;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">🎮 GameNova</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>WELCOME TO GAMENOVA</h1>
+  <p>Your Ultimate Gaming Universe</p>
+  <a class="btn" href="#games">Explore Games</a>
+</div>
+
+<section id="games">
+  <h2>🔥 Popular Games</h2>
+
+  <div class="games">
+    <div class="game"><span>🚗</span><h3>GTA V</h3></div>
+    <div class="game"><span>🔥</span><h3>Free Fire</h3></div>
+    <div class="game"><span>⛏️</span><h3>Minecraft</h3></div>
+    <div class="game"><span>⚔️</span><h3>BGMI</h3></div>
+    <div class="game"><span>🏎️</span><h3>Racing</h3></div>
+    <div class="game"><span>🧟</span><h3>Horror Games</h3></div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About GameNova</h2>
+  <p>Welcome to GameNova! Discover exciting games and explore the gaming world.</p>
+</section>
+
+<footer>
+  © 2026 GameNova | Made for Gamers 🎮
+</footer>
+
+</body>
+</html>
